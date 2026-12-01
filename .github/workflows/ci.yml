@@ -22,7 +22,7 @@ jobs:
           node-version: 24
 
       - name: Dependencies installeren
-        run: npm ci
+        run: npm install
 
       - name: Tests uitvoeren
         run: npm test
