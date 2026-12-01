@@ -17,7 +17,7 @@ function createStore() {
       if (todo) {
         todo.status = 'DONE';
       }
-      return todo;
+      return some;
     },
   };
 }
