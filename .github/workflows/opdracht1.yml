@@ -1,17 +1,18 @@
-name: opdracht 1 - Runner verkennen
+name: Opdracht 1 - Runner verkennen
 
 on:
   push:
 
 jobs:
- inspect-runner:
+  inspect-runner:
     runs-on: ubuntu-latest
     steps:
-      -name: Toon runner-informatie en werkmap
-       run: |
-        echo "=== Hostname ==="
-        hostname
-        echo "=== Gebruiker ==="
+      - name: Toon runner-informatie en werkmap
+        run: |
+          echo "=== Hostname ==="
+          hostname
+
+          echo "=== Gebruiker ==="
           whoami
 
           echo "=== Besturingssysteem ==="
